@@ -1,7 +1,7 @@
 url: https://jentlukmtglyfghtozvs.supabase.co/functions/v1/health-check?check=email
 status: up
 code: 200
-responseTime: 173
-lastUpdated: 2026-12-14T10:28:08.502Z
+responseTime: 149
+lastUpdated: 2026-12-15T16:23:35.296Z
 startTime: 2026-10-02T15:05:46.422Z
 generator: Upptime <https://github.com/upptime/upptime>
